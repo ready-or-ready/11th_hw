@@ -35,11 +35,12 @@ accuracy = accuracy_score(y_test, y_pred)
 print("\n Accuracy:", accuracy)
 print("\n Classification Report", classification_report(y_test, y_pred))
 
-#하이퍼파라미터 튜닝
+#하이퍼파라미터 튜닝 => 조정
+
 param_grid = {
     "criterion" : ['gini', 'entropy'],
-    "max_depth" : [2, 5],
-    "min_samples_split" : [2,10],
+    "max_depth" : [2, 3, 4, 5],
+    "min_samples_split" : [2,5,10],
     "min_samples_leaf" : [1, 2, 4]
 }
 
