@@ -1,5 +1,4 @@
 # 라이브러리 및 데이터 불러오기
-!pip install xgboost
 import warnings
 warnings.filterwarnings('ignore')
 
